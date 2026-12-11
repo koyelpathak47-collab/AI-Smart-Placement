@@ -1,0 +1,68 @@
+{
+  "koyelpathak47@gmail.com": {
+    "name": "Koyel Pathak",
+    "email": "koyelpathak47@gmail.com",
+    "academic": {
+      "degree": "B.Tech in CS",
+      "cgpa_raw": "8",
+      "effective_cgpa": 8.0,
+      "marksheet_extracted": null,
+      "tenth_twelfth": "98",
+      "marksheet_file": "12th result.pdf"
+    },
+    "specific_eligibility": {
+      "min_cgpa": 8.0,
+      "allowed_branches": [
+        "CS",
+        "B.TECH"
+      ],
+      "preferred_type": "All",
+      "target_role": "software developer",
+      "location": "India",
+      "core_skills": [
+        "python",
+        "java",
+        "javascript",
+        "html",
+        "css",
+        "sql",
+        "data structures",
+        "iot"
+      ]
+    },
+    "updated_at": "2026-11-28T14:32:30.627770"
+  },
+  "email address": {
+    "name": "Full Name",
+    "email": "Email Address",
+    "academic": {
+      "degree": "B.Tech in CS",
+      "cgpa_raw": "8",
+      "effective_cgpa": 8.0,
+      "marksheet_extracted": null,
+      "tenth_twelfth": "98",
+      "marksheet_file": "12th result.pdf"
+    },
+    "specific_eligibility": {
+      "min_cgpa": 8.0,
+      "allowed_branches": [
+        "CS",
+        "B.TECH"
+      ],
+      "preferred_type": "All",
+      "target_role": "software developer",
+      "location": "India",
+      "core_skills": [
+        "python",
+        "java",
+        "javascript",
+        "html",
+        "css",
+        "sql",
+        "data structures",
+        "iot"
+      ]
+    },
+    "updated_at": "2026-11-28T13:20:01.344449"
+  }
+}
